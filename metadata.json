@@ -1,0 +1,5 @@
+{
+  "name": "AI Career Consultant",
+  "description": "An AI-powered system that analyzes user résumés or LinkedIn profiles to identify skill strengths, detect skill gaps, and recommend personalized career paths, certifications, and job roles based on current market trends.",
+  "requestFramePermissions": []
+}
